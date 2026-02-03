@@ -133,6 +133,7 @@ hizbs
 * This project is intended for **educational and Islamic use**.
 
 ---
+## **Copied**
 
 ## 👤 Author
 
@@ -147,7 +148,6 @@ AI & Automation Engineer
 * LinkedIn: [https://linkedin.com/in/devxyasir](https://linkedin.com/in/devxyasir)
 * Twitter/X: [https://x.com/devxyasir](https://x.com/devxyasir)
 
-*(Replace links with your actual profiles)*
 
 ---
 
