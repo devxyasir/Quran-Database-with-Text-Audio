@@ -24,6 +24,7 @@ https://drive.google.com/file/d/1P0EKHJxtNwSA3m9kXcvFhXDIzDFcA0me/view?usp=shari
 - **Format:** SQL (`.sql`)
 - **Encoding:** UTF-8 (`utf8mb4`)
 - **Database Support:** MySQL / MariaDB
+- **File Size:** **183 MB**
 
 ---
 
@@ -82,5 +83,6 @@ This database is shared **solely for educational, research, and Islamic applicat
 Please use it with **respect, responsibility, and care**.
 
 > *“Indeed, it is a Noble Qur’an.”* — **Qur’an 56:77**
+
 
 
