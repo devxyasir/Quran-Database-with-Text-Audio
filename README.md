@@ -143,9 +143,9 @@ AI & Automation Engineer
 
 🌐 Social Links:
 
-* GitHub: [https://github.com/your-username](https://github.com/your-username)
-* LinkedIn: [https://linkedin.com/in/your-profile](https://linkedin.com/in/your-profile)
-* Twitter/X: [https://x.com/your-handle](https://x.com/your-handle)
+* GitHub: [https://github.com/devxyasir](https://github.com/devxyasir)
+* LinkedIn: [https://linkedin.com/in/devxyasir](https://linkedin.com/in/devxyasir)
+* Twitter/X: [https://x.com/devxyasir](https://x.com/devxyasir)
 
 *(Replace links with your actual profiles)*
 
