@@ -65,6 +65,7 @@ This database should be used **only for**:
 Improper handling or modification of Quranic content is **strongly discouraged**.
 
 ---
+## **Copied** 
 
 ## 👤 Author
 
@@ -81,4 +82,5 @@ This database is shared **solely for educational, research, and Islamic applicat
 Please use it with **respect, responsibility, and care**.
 
 > *“Indeed, it is a Noble Qur’an.”* — **Qur’an 56:77**
+
 
